@@ -1,0 +1,397 @@
+﻿estacion;hora;calendario;trenes_por_hora;pois_turisticos;tipo_estacion;indice_saturacion;nivel;estacion_jp;codigo_estacion;linea;operador
+Akihabara;6;FinDeSemana;6;6;Mixta;100;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;6;Semana;8;6;Mixta;75;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;7;FinDeSemana;11;6;Mixta;55;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;7;Semana;17;6;Mixta;35;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;8;FinDeSemana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;8;Semana;20;6;Mixta;30;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;9;FinDeSemana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;9;Semana;23;6;Mixta;26;🟢 Bajo;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;10;FinDeSemana;13;6;Mixta;46;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;10;Semana;21;6;Mixta;29;🟢 Bajo;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;11;FinDeSemana;11;6;Mixta;55;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;11;Semana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;12;FinDeSemana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;12;Semana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;13;FinDeSemana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;13;Semana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;14;FinDeSemana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;14;Semana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;15;FinDeSemana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;15;Semana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;16;FinDeSemana;14;6;Mixta;43;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;16;Semana;14;6;Mixta;43;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;17;FinDeSemana;13;6;Mixta;46;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;17;Semana;22;6;Mixta;27;🟢 Bajo;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;18;FinDeSemana;13;6;Mixta;46;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;18;Semana;22;6;Mixta;27;🟢 Bajo;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;19;FinDeSemana;13;6;Mixta;46;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;19;Semana;20;6;Mixta;30;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;20;FinDeSemana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;20;Semana;16;6;Mixta;38;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;21;FinDeSemana;10;6;Mixta;60;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;21;Semana;15;6;Mixta;40;🟡 Medio;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;22;FinDeSemana;9;6;Mixta;67;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;22;Semana;12;6;Mixta;50;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;23;FinDeSemana;9;6;Mixta;67;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Akihabara;23;Semana;11;6;Mixta;55;🔴 Alto;秋葉原;H-15;Hibiya;Tokyo Metro
+Asakusa;6;FinDeSemana;10;10;Turistica;100;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;6;Semana;12;10;Turistica;83;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;7;FinDeSemana;11;10;Turistica;91;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;7;Semana;16;10;Turistica;62;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;8;FinDeSemana;13;10;Turistica;77;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;8;Semana;23;10;Turistica;43;🟡 Medio;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;9;FinDeSemana;16;10;Turistica;62;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;9;Semana;19;10;Turistica;53;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;10;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;10;Semana;15;10;Turistica;67;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;11;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;11;Semana;15;10;Turistica;67;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;12;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;12;Semana;15;10;Turistica;67;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;13;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;13;Semana;15;10;Turistica;67;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;14;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;14;Semana;15;10;Turistica;67;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;15;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;15;Semana;16;10;Turistica;62;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;16;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;16;Semana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;17;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;17;Semana;24;10;Turistica;42;🟡 Medio;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;18;FinDeSemana;18;10;Turistica;56;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;18;Semana;25;10;Turistica;40;🟡 Medio;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;19;FinDeSemana;13;10;Turistica;77;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;19;Semana;19;10;Turistica;53;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;20;FinDeSemana;13;10;Turistica;77;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;20;Semana;14;10;Turistica;71;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;21;FinDeSemana;12;10;Turistica;83;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;21;Semana;14;10;Turistica;71;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;22;FinDeSemana;9;10;Turistica;111;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;22;Semana;12;10;Turistica;83;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;23;FinDeSemana;8;10;Turistica;125;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Asakusa;23;Semana;11;10;Turistica;91;🔴 Alto;浅草;G-19;Ginza;Tokyo Metro
+Daiba;6;FinDeSemana;9;7;Turistica;78;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;6;Semana;10;7;Turistica;70;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;7;FinDeSemana;11;7;Turistica;64;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;7;Semana;16;7;Turistica;44;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;8;FinDeSemana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;8;Semana;17;7;Turistica;41;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;9;FinDeSemana;14;7;Turistica;50;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;9;Semana;16;7;Turistica;44;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;10;FinDeSemana;15;7;Turistica;47;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;10;Semana;14;7;Turistica;50;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;11;FinDeSemana;15;7;Turistica;47;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;11;Semana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;12;FinDeSemana;14;7;Turistica;50;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;12;Semana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;13;FinDeSemana;16;7;Turistica;44;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;13;Semana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;14;FinDeSemana;15;7;Turistica;47;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;14;Semana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;15;FinDeSemana;15;7;Turistica;47;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;15;Semana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;16;FinDeSemana;15;7;Turistica;47;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;16;Semana;16;7;Turistica;44;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;17;FinDeSemana;15;7;Turistica;47;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;17;Semana;17;7;Turistica;41;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;18;FinDeSemana;14;7;Turistica;50;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;18;Semana;17;7;Turistica;41;🟡 Medio;お台場;U-07;Yurikamome;Yurikamome
+Daiba;19;FinDeSemana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;19;Semana;13;7;Turistica;54;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;20;FinDeSemana;11;7;Turistica;64;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;20;Semana;11;7;Turistica;64;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;21;FinDeSemana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;21;Semana;12;7;Turistica;58;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;22;FinDeSemana;8;7;Turistica;88;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;22;Semana;8;7;Turistica;88;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;23;FinDeSemana;6;7;Turistica;117;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Daiba;23;Semana;6;7;Turistica;117;🔴 Alto;お台場;U-07;Yurikamome;Yurikamome
+Ginza;6;FinDeSemana;9;7;Mixta;78;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;6;Semana;11;7;Mixta;64;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;7;FinDeSemana;9;7;Mixta;78;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;7;Semana;17;7;Mixta;41;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;8;FinDeSemana;14;7;Mixta;50;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;8;Semana;26;7;Mixta;27;🟢 Bajo;銀座;G-09;Ginza;Tokyo Metro
+Ginza;9;FinDeSemana;15;7;Mixta;47;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;9;Semana;22;7;Mixta;32;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;10;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;10;Semana;17;7;Mixta;41;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;11;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;11;Semana;15;7;Mixta;47;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;12;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;12;Semana;15;7;Mixta;47;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;13;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;13;Semana;15;7;Mixta;47;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;14;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;14;Semana;15;7;Mixta;47;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;15;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;15;Semana;15;7;Mixta;47;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;16;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;16;Semana;20;7;Mixta;35;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;17;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;17;Semana;24;7;Mixta;29;🟢 Bajo;銀座;G-09;Ginza;Tokyo Metro
+Ginza;18;FinDeSemana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;18;Semana;25;7;Mixta;28;🟢 Bajo;銀座;G-09;Ginza;Tokyo Metro
+Ginza;19;FinDeSemana;16;7;Mixta;44;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;19;Semana;23;7;Mixta;30;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;20;FinDeSemana;13;7;Mixta;54;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;20;Semana;18;7;Mixta;39;🟡 Medio;銀座;G-09;Ginza;Tokyo Metro
+Ginza;21;FinDeSemana;12;7;Mixta;58;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;21;Semana;14;7;Mixta;50;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;22;FinDeSemana;10;7;Mixta;70;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;22;Semana;13;7;Mixta;54;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;23;FinDeSemana;9;7;Mixta;78;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Ginza;23;Semana;12;7;Mixta;58;🔴 Alto;銀座;G-09;Ginza;Tokyo Metro
+Meiji-jingumae (Harajuku);6;FinDeSemana;8;8;Turistica;100;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);6;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);7;FinDeSemana;10;8;Turistica;80;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);7;Semana;15;8;Turistica;53;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);8;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);8;Semana;22;8;Turistica;36;🟡 Medio;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);9;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);9;Semana;18;8;Turistica;44;🟡 Medio;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);10;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);10;Semana;14;8;Turistica;57;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);11;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);11;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);12;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);12;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);13;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);13;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);14;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);14;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);15;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);15;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);16;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);16;Semana;15;8;Turistica;53;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);17;FinDeSemana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);17;Semana;16;8;Turistica;50;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);18;FinDeSemana;11;8;Turistica;73;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);18;Semana;17;8;Turistica;47;🟡 Medio;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);19;FinDeSemana;10;8;Turistica;80;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);19;Semana;13;8;Turistica;62;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);20;FinDeSemana;11;8;Turistica;73;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);20;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);21;FinDeSemana;10;8;Turistica;80;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);21;Semana;12;8;Turistica;67;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);22;FinDeSemana;6;8;Turistica;133;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);22;Semana;11;8;Turistica;73;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);23;FinDeSemana;6;8;Turistica;133;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Meiji-jingumae (Harajuku);23;Semana;9;8;Turistica;89;🔴 Alto;明治神宮前（原宿）;C-03;Chiyoda;Tokyo Metro
+Ikebukuro;6;FinDeSemana;10;6;Mixta;60;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;6;Semana;14;6;Mixta;43;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;7;FinDeSemana;11;6;Mixta;55;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;7;Semana;24;6;Mixta;25;🟢 Bajo;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;8;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;8;Semana;27;6;Mixta;22;🟢 Bajo;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;9;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;9;Semana;20;6;Mixta;30;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;10;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;10;Semana;14;6;Mixta;43;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;11;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;11;Semana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;12;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;12;Semana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;13;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;13;Semana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;14;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;14;Semana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;15;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;15;Semana;15;6;Mixta;40;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;16;FinDeSemana;13;6;Mixta;46;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;16;Semana;23;6;Mixta;26;🟢 Bajo;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;17;FinDeSemana;11;6;Mixta;55;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;17;Semana;24;6;Mixta;25;🟢 Bajo;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;18;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;18;Semana;24;6;Mixta;25;🟢 Bajo;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;19;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;19;Semana;20;6;Mixta;30;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;20;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;20;Semana;17;6;Mixta;35;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;21;FinDeSemana;12;6;Mixta;50;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;21;Semana;13;6;Mixta;46;🟡 Medio;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;22;FinDeSemana;10;6;Mixta;60;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;22;Semana;11;6;Mixta;55;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;23;FinDeSemana;9;6;Mixta;67;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Ikebukuro;23;Semana;10;6;Mixta;60;🔴 Alto;池袋;M-25;Marunouchi;Tokyo Metro
+Nakameguro;6;FinDeSemana;9;5;Turistica;56;🔴 Alto;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;6;Semana;14;5;Turistica;36;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;7;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;7;Semana;18;5;Turistica;28;🟢 Bajo;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;8;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;8;Semana;23;5;Turistica;22;🟢 Bajo;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;9;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;9;Semana;23;5;Turistica;22;🟢 Bajo;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;10;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;10;Semana;15;5;Turistica;33;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;11;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;11;Semana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;12;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;12;Semana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;13;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;13;Semana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;14;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;14;Semana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;15;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;15;Semana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;16;FinDeSemana;13;5;Turistica;38;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;16;Semana;18;5;Turistica;28;🟢 Bajo;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;17;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;17;Semana;23;5;Turistica;22;🟢 Bajo;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;18;FinDeSemana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;18;Semana;19;5;Turistica;26;🟢 Bajo;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;19;FinDeSemana;11;5;Turistica;45;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;19;Semana;16;5;Turistica;31;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;20;FinDeSemana;10;5;Turistica;50;🔴 Alto;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;20;Semana;15;5;Turistica;33;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;21;FinDeSemana;10;5;Turistica;50;🔴 Alto;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;21;Semana;13;5;Turistica;38;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;22;FinDeSemana;9;5;Turistica;56;🔴 Alto;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;22;Semana;12;5;Turistica;42;🟡 Medio;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;23;FinDeSemana;6;5;Turistica;83;🔴 Alto;中目黒;H-01;Hibiya;Tokyo Metro
+Nakameguro;23;Semana;8;5;Turistica;62;🔴 Alto;中目黒;H-01;Hibiya;Tokyo Metro
+Roppongi;6;FinDeSemana;8;6;Turistica;75;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;6;Semana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;7;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;7;Semana;18;6;Turistica;33;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;8;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;8;Semana;22;6;Turistica;27;🟢 Bajo;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;9;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;9;Semana;24;6;Turistica;25;🟢 Bajo;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;10;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;10;Semana;16;6;Turistica;38;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;11;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;11;Semana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;12;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;12;Semana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;13;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;13;Semana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;14;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;14;Semana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;15;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;15;Semana;13;6;Turistica;46;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;16;FinDeSemana;13;6;Turistica;46;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;16;Semana;16;6;Turistica;38;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;17;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;17;Semana;23;6;Turistica;26;🟢 Bajo;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;18;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;18;Semana;19;6;Turistica;32;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;19;FinDeSemana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;19;Semana;17;6;Turistica;35;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;20;FinDeSemana;10;6;Turistica;60;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;20;Semana;15;6;Turistica;40;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;21;FinDeSemana;10;6;Turistica;60;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;21;Semana;13;6;Turistica;46;🟡 Medio;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;22;FinDeSemana;9;6;Turistica;67;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;22;Semana;12;6;Turistica;50;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;23;FinDeSemana;7;6;Turistica;86;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Roppongi;23;Semana;10;6;Turistica;60;🔴 Alto;六本木;H-04;Hibiya;Tokyo Metro
+Shibuya;6;FinDeSemana;8;8;Mixta;100;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;6;Semana;12;8;Mixta;67;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;7;FinDeSemana;11;8;Mixta;73;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;7;Semana;20;8;Mixta;40;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;8;FinDeSemana;13;8;Mixta;62;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;8;Semana;26;8;Mixta;31;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;9;FinDeSemana;17;8;Mixta;47;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;9;Semana;20;8;Mixta;40;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;10;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;10;Semana;16;8;Mixta;50;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;11;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;11;Semana;15;8;Mixta;53;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;12;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;12;Semana;15;8;Mixta;53;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;13;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;13;Semana;15;8;Mixta;53;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;14;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;14;Semana;15;8;Mixta;53;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;15;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;15;Semana;16;8;Mixta;50;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;16;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;16;Semana;21;8;Mixta;38;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;17;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;17;Semana;25;8;Mixta;32;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;18;FinDeSemana;18;8;Mixta;44;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;18;Semana;25;8;Mixta;32;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;19;FinDeSemana;15;8;Mixta;53;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;19;Semana;21;8;Mixta;38;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;20;FinDeSemana;13;8;Mixta;62;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;20;Semana;17;8;Mixta;47;🟡 Medio;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;21;FinDeSemana;11;8;Mixta;73;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;21;Semana;14;8;Mixta;57;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;22;FinDeSemana;10;8;Mixta;80;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;22;Semana;12;8;Mixta;67;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;23;FinDeSemana;8;8;Mixta;100;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shibuya;23;Semana;12;8;Mixta;67;🔴 Alto;渋谷;G-01;Ginza;Tokyo Metro
+Shinjuku;6;FinDeSemana;10;7;Mixta;70;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;6;Semana;15;7;Mixta;47;🟡 Medio;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;7;FinDeSemana;10;7;Mixta;70;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;7;Semana;23;7;Mixta;30;🟡 Medio;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;8;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;8;Semana;27;7;Mixta;26;🟢 Bajo;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;9;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;9;Semana;21;7;Mixta;33;🟡 Medio;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;10;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;10;Semana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;11;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;11;Semana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;12;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;12;Semana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;13;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;13;Semana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;14;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;14;Semana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;15;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;15;Semana;16;7;Mixta;44;🟡 Medio;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;16;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;16;Semana;21;7;Mixta;33;🟡 Medio;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;17;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;17;Semana;24;7;Mixta;29;🟢 Bajo;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;18;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;18;Semana;24;7;Mixta;29;🟢 Bajo;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;19;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;19;Semana;24;7;Mixta;29;🟢 Bajo;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;20;FinDeSemana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;20;Semana;16;7;Mixta;44;🟡 Medio;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;21;FinDeSemana;13;7;Mixta;54;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;21;Semana;12;7;Mixta;58;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;22;FinDeSemana;9;7;Mixta;78;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;22;Semana;11;7;Mixta;64;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;23;FinDeSemana;8;7;Mixta;88;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Shinjuku;23;Semana;9;7;Mixta;78;🔴 Alto;新宿;M-08;Marunouchi;Tokyo Metro
+Ueno;6;FinDeSemana;10;9;Turistica;90;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;6;Semana;11;9;Turistica;82;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;7;FinDeSemana;9;9;Turistica;100;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;7;Semana;14;9;Turistica;64;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;8;FinDeSemana;13;9;Turistica;69;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;8;Semana;23;9;Turistica;39;🟡 Medio;上野;G-16;Ginza;Tokyo Metro
+Ueno;9;FinDeSemana;14;9;Turistica;64;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;9;Semana;19;9;Turistica;47;🟡 Medio;上野;G-16;Ginza;Tokyo Metro
+Ueno;10;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;10;Semana;16;9;Turistica;56;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;11;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;11;Semana;15;9;Turistica;60;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;12;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;12;Semana;15;9;Turistica;60;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;13;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;13;Semana;15;9;Turistica;60;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;14;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;14;Semana;15;9;Turistica;60;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;15;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;15;Semana;15;9;Turistica;60;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;16;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;16;Semana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;17;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;17;Semana;24;9;Turistica;38;🟡 Medio;上野;G-16;Ginza;Tokyo Metro
+Ueno;18;FinDeSemana;18;9;Turistica;50;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;18;Semana;25;9;Turistica;36;🟡 Medio;上野;G-16;Ginza;Tokyo Metro
+Ueno;19;FinDeSemana;17;9;Turistica;53;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;19;Semana;19;9;Turistica;47;🟡 Medio;上野;G-16;Ginza;Tokyo Metro
+Ueno;20;FinDeSemana;14;9;Turistica;64;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;20;Semana;19;9;Turistica;47;🟡 Medio;上野;G-16;Ginza;Tokyo Metro
+Ueno;21;FinDeSemana;12;9;Turistica;75;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;21;Semana;14;9;Turistica;64;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;22;FinDeSemana;10;9;Turistica;90;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;22;Semana;13;9;Turistica;69;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;23;FinDeSemana;9;9;Turistica;100;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
+Ueno;23;Semana;13;9;Turistica;69;🔴 Alto;上野;G-16;Ginza;Tokyo Metro
